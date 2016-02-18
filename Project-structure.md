@@ -1,5 +1,3 @@
-# Project structure
-
 The project structure depends on whether you have created a project with or without AngularJS.
 
 ## Project structure with AngularJS
